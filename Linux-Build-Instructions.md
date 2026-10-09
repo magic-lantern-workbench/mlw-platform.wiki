@@ -49,7 +49,7 @@ docker compose down               # stop everything, keep the data
 docker compose down -v            # stop everything and delete all data
 `````
 
->[!Warn]
+>[!Warning]
 > Using the -v option will delete all data
 
 
