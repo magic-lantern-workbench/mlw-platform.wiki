@@ -1,10 +1,13 @@
-The Magic Lantern Workbench is built and executed using Docker Compose.
+The Magic Lantern Workbench is built and executed using Docker Compose. The compose scripts are designed for both local development
+and production releases.
 
 # Dependencies
 
-TBD
+Magic Lantern Workbench platform has the following dependencies:
 
-# Details
+* Ubuuntu
+
+# Build Details
 
 These instructions are mainly for local development. Please refer to the _MLW_Keycloak.docx_ document for production distributions.
 
@@ -52,4 +55,7 @@ docker compose down -v            # stop everything and delete all data
 >[!Warning]
 > Using the -v option will delete all data volumes. User Beware.
 
+# Using Magic Lantern Workbench
+
+Please refer to _MLW_Keycloak.docx_ for details on logging into the platform application. The document also provides information for User Management administration.
 
