@@ -50,6 +50,6 @@ docker compose down -v            # stop everything and delete all data
 `````
 
 >[!Warning]
-> Using the -v option will delete all data
+> Using the -v option will delete all data volumes. User Beware.
 
 
