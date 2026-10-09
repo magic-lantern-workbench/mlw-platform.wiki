@@ -6,3 +6,9 @@ This project provides the foundation for the Magic Lantern Workbench toolchain. 
 * Production management and workflow process for digital media content.
 * Integration support with other Magic Lantern tools.
 * Integration support for third-party applications and tools (TBD)
+
+# Documentation
+
+Besides this wiki, documentation may be found at
+
+* [Github Microsoft Word documents](https://github.com/magic-lantern-workbench/mlw-platform/tree/main/doc)
