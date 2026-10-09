@@ -3,13 +3,15 @@ and production releases.
 
 # Dependencies
 
-Magic Lantern Workbench platform has the following dependencies:
+Magic Lantern Workbench platform development has the following dependencies:
 
-* Ubuuntu
+* Ubuntu 24.04 LTS 64-bit Linux OS
+* git
+* Docker version 29.7.2
 
 # Build Details
 
-These instructions are mainly for local development. Please refer to the _MLW_Keycloak.docx_ document for production distributions.
+These instructions are mainly for local development. Please refer to the _MLW_Keycloak.docx_ document for production distributions and deployment configuration.
 
 ## Retrieve Source
 
