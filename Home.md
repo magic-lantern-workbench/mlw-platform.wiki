@@ -11,4 +11,4 @@ This project provides the foundation for the Magic Lantern Workbench toolchain. 
 
 Besides this wiki, documentation may be found at
 
-* [Github Microsoft Word documents](https://github.com/magic-lantern-workbench/mlw-platform/tree/main/doc)
+* mlw-platform [Github Microsoft Word documents](https://github.com/magic-lantern-workbench/mlw-platform/tree/main/doc)
