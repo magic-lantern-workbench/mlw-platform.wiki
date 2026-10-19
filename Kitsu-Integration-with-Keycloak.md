@@ -2,11 +2,11 @@ You can integrate Kitsu with Keycloak using either OpenID Connect (OIDC) or SAML
 
 # OIDC Integration
 
-Kitsu supports OpenID Connect SSO via its _/api/auth/oidc/callback_ endpoint. To enable OIDC with Keycloak:
+Kitsu supports OpenID Connect SSO via its _/api/auth/oidc/callback_ endpoint.
 
-1. Enable OIDC in Kitsu
+## Enable OIDC in Kitsu
 
-Set the following in _/etc/zou/zou.env_:
+To enable OIDC with Keycloak, set the following in _/etc/zou/zou.env_:
 
 `````
 OIDC_ENABLED=true
@@ -20,7 +20,7 @@ OIDC_CLIENT_SECRET=<your_keycloak_client_secret>
 * OIDC_CLIENT_ID and OIDC_CLIENT_SECRET are from the Keycloak client registration.
 * Optional: set OIDC_SCOPES, OIDC_EMAIL_CLAIM, OIDC_GIVEN_NAME_CLAIM, OIDC_FAMILY_NAME_CLAIM, OIDC_REQUIRE_EMAIL_VERIFIED, and OIDC_SKIP_2FA as needed 
 
-2. Register Kitsu in Keycloak
+## Register Kitsu in Keycloak
 
 Create an OIDC Client in Keycloak.
 
@@ -32,7 +32,7 @@ https://<your_kitsu_domain>/api/auth/oidc/callback
 
 Configure client authentication (client ID/secret) and required scopes (e.g., openid, email, profile).
 
-3. Authentication Flow
+## Authentication Flow
 
 * User clicks “Login with Keycloak” on Kitsu.
 * Kitsu redirects to Keycloak’s login page.
