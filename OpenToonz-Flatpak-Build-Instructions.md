@@ -2,6 +2,14 @@
 
 We can clone the _flathub/io.github.OpenToonz_ repository and build it locally on Ubuntu 24.04, but we’ll need the Flatpak build tools and some extra dependencies.
 
+## Why do we want to do this?
+
+_OpenToonz_ does not officially support a Linux distribution. There are other AppImage and Snap distributions (community supported), but they are not kept current. WizzerWorks intends to provide a Magic Lantern Workbench configuration that bundles _OpenToonz_ with _Keycloak_ and _mlw-storage_. This bundle will synchronize with the _OpenToonz_ releases but also provide login support for user and role management. Plans are also in place to provide per-user access to remote storage and removable media configurations (mlw-storage). These features will require modifications to the _OpenToonz_ software stack. There is no guarantee that this work will be accepted as part of the official OpenToonz distribution; so, for now, we can build a Flatpak for Linux.
+
+>[!Note]
+> This is not a cross-platform solution for Windows or MacOS. A similar strategy may need to be created for those target distributions.
+> Stay tooned.
+
 # Clone the repository
 
 On your Ubuntu terminal, navigate to a working directory and run:
