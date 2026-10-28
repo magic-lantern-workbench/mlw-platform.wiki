@@ -125,16 +125,9 @@ This is the only method that guarantees:
 
 ### Recommended Backup Strategy
 
-<html>
-<body>
-<!--StartFragment--><h2 style="border: 0px; border-collapse: collapse; border-spacing: 0px; list-style: none; margin: 0px; padding: 0px 0px 12px; font: 700 20px / 26px roboto, helvetica, sans-serif; color: rgb(0, 0, 0); letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Recommended Backup Strategy</h2><div class="cht_tbl_scroll" data-bm="61" style="--cht-table-sticky-column: 1; position: relative; margin-block-end: 24px; color: rgb(0, 0, 0); font-family: roboto, helvetica, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="cht_tbl_scroller" id="cht_tbl_scroller_1" style="container-type: inline-size; border-start-start-radius: 24px; border-end-start-radius: 24px; overflow-x: auto; scrollbar-width: none;">
-Purpose | Recommended Method
--- | --
-Full production backup | Database backup (PostgreSQL dump or snapshot)
-Configuration-as-code / migration | kc.sh export or Admin Console export
-Automated CI/CD config management | keycloak-config-cli (GitOps)
-Single realm config snapshot | kc.sh export --realm <name>
-
-</div></div><!--EndFragment-->
-</body>
-</html>
+| Purpose | Recommended Method |
+| -- | -- | 
+| Full production backup | Database backup (PostgreSQL dump or snapshot) |
+| Configuration-as-code / migration | kc.sh export or Admin Console export |
+| Automated CI/CD config management | keycloak-config-cli (GitOps) |
+| Single realm config snapshot | kc.sh export --realm <name> |
