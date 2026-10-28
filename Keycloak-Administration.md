@@ -2,11 +2,11 @@ This page provides information on how to administer **Keycloak**.
 
 # CLI Tools
 
-**kc.sh** is the command-line interface (CLI) for managing Keycloak server operations, configuration, and data workflows.
+**kc.sh** is the command-line interface (CLI) for managing _Keycloak_ server operations, configuration, and data workflows.
 
 ## Overview
 
-_kc.sh_ is the Keycloak server CLI, part of the Keycloak identity and access management platform. It is located in the _$KEYCLOAK_HOME/bin_ directory alongside other helper scripts like _kcadm.sh_ (Admin CLI) and _kcreg.sh_ (Client Registration CLI) and is used to manage the server lifecycle, configuration, and data import/export tasks.
+_kc.sh_ is the _Keycloak_ server CLI, part of the _Keycloak_ identity and access management platform. It is located in the _$KEYCLOAK_HOME/bin_ directory alongside other helper scripts like _kcadm.sh_ (Admin CLI) and _kcreg.sh_ (Client Registration CLI) and is used to manage the server lifecycle, configuration, and data import/export tasks.
 
 ### Key Functions
 
@@ -33,12 +33,12 @@ _kc.sh_ accepts configuration via:
 
 * Local development and testing
 * Production server deployment with optimized builds
-* Containerized environments (Docker, Podman, Kubernetes) for automated Keycloak setups 
+* Containerized environments (Docker, Podman, Kubernetes) for automated _Keycloak_ setups 
 * Managing authentication protocols like SAML 2.0, OpenID Connect, OAuth 2.0, and LDAP/AD integration 
 
 ### Summary
 
-kc.sh is an essential tool for Keycloak administrators and developers, providing a unified CLI to start, configure, optimize, and manage Keycloak servers efficiently across different environments. It simplifies server operations, supports automation, and integrates with modern infrastructure workflows.
+_kc.sh_ is an essential tool for _Keycloak _administrators and developers, providing a unified CLI to start, configure, optimize, and manage Keycloak servers efficiently across different environments. It simplifies server operations, supports automation, and integrates with modern infrastructure workflows.
 
 ## Backup Strategy
 
