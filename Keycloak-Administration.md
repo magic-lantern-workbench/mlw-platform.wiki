@@ -139,7 +139,7 @@ This is the only method that guarantees:
 `````
 kc.sh export --realm myrealm --dir /backup/keycloak/
 `````
-3 Backup database:
+3. Backup database:
 `````
 pg_dump -Fc keycloakdb > keycloakdb.dump
 `````
