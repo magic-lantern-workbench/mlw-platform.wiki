@@ -42,6 +42,8 @@ _kc.sh_ is an essential tool for _Keycloak_ administrators and developers, provi
 
 ## Backup Strategy
 
+### Backing Up a Realm Configuration
+
 The supported way to back up a _Keycloak_ realm configuration is to export the realm as a JSON file using
 
 `````
@@ -50,7 +52,7 @@ kc.sh export --realm <name>
 
 or the Admin Console’s Partial Export, but this is not a full backup, only the database backup is complete.
 
-### CLI Export (Recommended for Full Realm Config)
+#### CLI Export (Recommended for Full Realm Config)
 
 _Keycloak_ provides a command-line export that produces a JSON representation of the realm.
 
@@ -64,13 +66,13 @@ or
 kc.sh export --realm <realm-name> --file /path/to/realm-export.json
 `````
 
-#### Notes
+##### Notes
 
 * Must stop all Keycloak nodes before exporting to ensure consistency.
 * Export includes clients, roles, authentication flows, identity providers, and optionally users.
 * Export does not include sessions, events, or tokens.
 
-### Admin Console (Partial Export)
+#### Admin Console (Partial Export)
 
 Use the Admin Console User Interface
 
@@ -83,7 +85,29 @@ Options include:
 * Export groups and roles
 * Produces a downloadable JSON file.
 
-#### Limitations
+##### Limitations
 
 * Does not include secrets or hashed passwords.
 * Not suitable for production backup.
+
+#### Admin REST API
+
+You can export the realm representation via:
+
+`````
+GET /admin/realms/{realm}
+`````
+
+This returns the full realm configuration JSON.
+
+#### What Realm Export Does Not Capture
+
+Realm export is not a full backup. It omits:
+
+* User sessions
+* Offline tokens
+* Event logs
+* Persisted sessions
+* Workflow state
+* Revoked tokens
+* Some secrets depending on export method
