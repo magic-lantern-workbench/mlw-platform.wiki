@@ -112,10 +112,10 @@ GET /admin/realms/{realm}
 
 This returns the full realm configuration JSON.
 
-### The Only Complete Backup: Database Backup
+### Complete Backup: Database Backup
 
 All _Keycloak_ state, including realms, users, credentials, roles, and signing keys, is stored in the database.
-A reliable backup = database backup (pg_dump, pg_basebackup, snapshots).
+A reliable backup must use database backup (pg_dump, pg_basebackup, snapshots).
 
 This is the only method that guarantees:
 
@@ -130,4 +130,19 @@ This is the only method that guarantees:
 | Full production backup | Database backup (PostgreSQL dump or snapshot) |
 | Configuration-as-code / migration | kc.sh export or Admin Console export |
 | Automated CI/CD config management | keycloak-config-cli (GitOps) |
-| Single realm config snapshot | kc.sh export --realm <name> |
+| Single realm config snapshot | _kc.sh export --realm <name>_ |
+
+### Example: Full Realm Export + Database Backup
+
+1. Stop Keycloak (for consistent export).
+2. Export realm:
+`````
+kc.sh export --realm myrealm --dir /backup/keycloak/
+`````
+3 Backup database:
+`````
+pg_dump -Fc keycloakdb > keycloakdb.dump
+`````
+4. Store both in version control or secure storage.
+
+This ensures both configuration portability and disaster recovery.
