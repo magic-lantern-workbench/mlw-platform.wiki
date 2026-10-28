@@ -1,0 +1,65 @@
+This page provides information on how to administer **Keycloak**.
+
+# CLI Tools
+
+**kc.sh** is the command-line interface (CLI) for managing Keycloak server operations, configuration, and data workflows.
+
+## Overview
+
+_kc.sh_ is the Keycloak server CLI, part of the Keycloak identity and access management platform. It is located in the _$KEYCLOAK_HOME/bin_ directory alongside other helper scripts like _kcadm.sh_ (Admin CLI) and _kcreg.sh_ (Client Registration CLI) and is used to manage the server lifecycle, configuration, and data import/export tasks.
+
+### Key Functions
+
+**start-dev**: Launches Keycloak in development mode with relaxed security checks, suitable for local testing but not production.
+
+**start**: Runs Keycloak in production mode with secure settings, TLS, and hostname configuration.
+
+**build**: Prepares an optimized server distribution for faster startup and efficient configuration.
+
+**show-config**: Displays the effective configuration and the source of each value, useful for debugging.
+
+**export/import**: Transfers realm configurations, including clients, roles, users, and authentication flows, supporting backup, migration, or infrastructure-as-code workflows.
+
+### Configuration Options
+
+_kc.sh_ accepts configuration via:
+
+* Command-line parameters (e.g., --db-url=jdbc:postgresql://localhost/keycloak)
+* Environment variables prefixed with KC_ (e.g., KC_DB_URL)
+* Configuration files (conf/keycloak.conf)
+* Java KeyStore files for sensitive options 
+
+### Use Cases
+
+* Local development and testing
+* Production server deployment with optimized builds
+* Containerized environments (Docker, Podman, Kubernetes) for automated Keycloak setups 
+* Managing authentication protocols like SAML 2.0, OpenID Connect, OAuth 2.0, and LDAP/AD integration 
+
+### Summary
+
+kc.sh is an essential tool for Keycloak administrators and developers, providing a unified CLI to start, configure, optimize, and manage Keycloak servers efficiently across different environments. It simplifies server operations, supports automation, and integrates with modern infrastructure workflows.
+
+## Backup Strategy
+
+The supported way to back up a _Keycloak_ realm configuration is to export the realm as a JSON file using
+
+`````
+kc.sh export --realm <name>
+`````
+
+or the Admin Console’s Partial Export, but this is not a full backup, only the database backup is complete.
+
+### CLI Export (Recommended for Full Realm Config)
+
+_Keycloak_ provides a command-line export that produces a JSON representation of the realm.
+
+`````
+kc.sh export --realm <realm-name> --dir /path/to/export/
+`````
+
+or
+
+`````
+kc.sh export --realm <realm-name> --file /path/to/realm-export.json
+`````
