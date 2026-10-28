@@ -38,7 +38,7 @@ _kc.sh_ accepts configuration via:
 
 ### Summary
 
-_kc.sh_ is an essential tool for _Keycloak _administrators and developers, providing a unified CLI to start, configure, optimize, and manage Keycloak servers efficiently across different environments. It simplifies server operations, supports automation, and integrates with modern infrastructure workflows.
+_kc.sh_ is an essential tool for _Keycloak_ administrators and developers, providing a unified CLI to start, configure, optimize, and manage Keycloak servers efficiently across different environments. It simplifies server operations, supports automation, and integrates with modern infrastructure workflows.
 
 ## Backup Strategy
 
@@ -63,3 +63,27 @@ or
 `````
 kc.sh export --realm <realm-name> --file /path/to/realm-export.json
 `````
+
+#### Notes
+
+* Must stop all Keycloak nodes before exporting to ensure consistency.
+* Export includes clients, roles, authentication flows, identity providers, and optionally users.
+* Export does not include sessions, events, or tokens.
+
+### Admin Console (Partial Export)
+
+Use the Admin Console User Interface
+
+Navigate to:
+**Realm Settings → Partial Export**
+
+Options include:
+
+* Export clients
+* Export groups and roles
+* Produces a downloadable JSON file.
+
+#### Limitations
+
+* Does not include secrets or hashed passwords.
+* Not suitable for production backup.
